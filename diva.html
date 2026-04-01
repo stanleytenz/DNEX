@@ -1,0 +1,82 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DNEX | DIVA</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="site-header">
+        <div class="brand">
+          <img src="DNEX logo.png" alt="DNEX logo" />
+          <div class="brand-name">DNEX</div>
+        </div>
+        <nav class="site-nav">
+          <a href="index.html">Home</a>
+          <a href="diva.html">Ask DIVA</a>
+          <a href="goal.html">Make Your Goal</a>
+          <a href="calendar.html">Calendar</a>
+          <a href="about.html">About DNEX</a>
+        </nav>
+        <div class="auth-actions">
+          <a class="ghost" href="login.html">Log in</a>
+          <a class="primary" href="register.html">Register</a>
+        </div>
+        <button class="nav-toggle" type="button">Menu</button>
+      </header>
+
+      <main class="main-content diva-content">
+        <section class="diva-layout">
+          <aside class="diva-sidebar">
+            <div>
+              <h3>Welcome, Stanley</h3>
+              <p>Start a new chat or continue a recent session.</p>
+            </div>
+            <button class="new-chat" type="button">+ New chat</button>
+            <div class="chat-history">
+              <div class="history-item">Meal review · Today</div>
+              <div class="history-item">Weekly check-in · Mar 31</div>
+              <div class="history-item">Goal review · Mar 28</div>
+            </div>
+          </aside>
+
+          <div class="diva-main">
+            <div class="diva-head">
+              <div class="diva-logo">
+                <img src="DIVA_CIRCLE_4.png" alt="DIVA logo" />
+              </div>
+              <div class="diva-title">
+                <h1>DIVA</h1>
+                <p>Your Dipostar Intelligence Virtual Assistant.</p>
+              </div>
+            </div>
+
+            <div class="diva-chat">
+              <div class="chat-bubble assistant">
+                Hi! Share your meal or activity for today, and I’ll estimate calories and macros for you.
+              </div>
+              <div class="chat-bubble user">
+                Breakfast: oatmeal + banana + black coffee.
+              </div>
+              <div class="chat-bubble assistant">
+                Great start. I’ll estimate roughly 320–380 kcal with balanced carbs and fiber.
+              </div>
+            </div>
+
+            <div class="chat-input">
+              <button class="add-btn" type="button">+</button>
+              <input type="text" placeholder="Ask DIVA about your meals, activity, or goals..." />
+              <button class="send-btn" type="button">Send</button>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">DNEX | Dipostar Nutrition Expert</footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
+

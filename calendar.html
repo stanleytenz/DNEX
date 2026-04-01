@@ -1,0 +1,77 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DNEX | Calendar</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="site-header">
+        <div class="brand">
+          <img src="DNEX logo.png" alt="DNEX logo" />
+          <div class="brand-name">DNEX</div>
+        </div>
+        <nav class="site-nav">
+          <a href="index.html">Home</a>
+          <a href="diva.html">Ask DIVA</a>
+          <a href="goal.html">Make Your Goal</a>
+          <a href="calendar.html">Calendar</a>
+          <a href="about.html">About DNEX</a>
+        </nav>
+        <div class="auth-actions">
+          <a class="ghost" href="login.html">Log in</a>
+          <a class="primary" href="register.html">Register</a>
+        </div>
+        <button class="nav-toggle" type="button">Menu</button>
+      </header>
+
+      <main class="main-content">
+        <section class="calendar-wrapper">
+          <div class="calendar-card">
+            <div class="calendar-header">
+              <div class="calendar-title">
+                <h1 id="calendar-month">April</h1>
+                <span id="calendar-year">2026</span>
+              </div>
+              <div class="calendar-controls">
+                <button class="month-btn" type="button" id="prev-month">Prev</button>
+                <button class="month-btn" type="button" id="next-month">Next</button>
+              </div>
+            </div>
+
+            <div class="calendar-grid-wrapper">
+              <div class="calendar-weekdays">
+                <div class="calendar-day">SUN</div>
+                <div class="calendar-day">MON</div>
+                <div class="calendar-day">TUE</div>
+                <div class="calendar-day">WED</div>
+                <div class="calendar-day">THU</div>
+                <div class="calendar-day">FRI</div>
+                <div class="calendar-day">SAT</div>
+              </div>
+              <div class="calendar-grid" id="calendar-grid"></div>
+            </div>
+            <div class="calendar-selected" id="calendar-selected">Selected date: -</div>
+          </div>
+
+          <div class="calendar-mini">
+            <div class="mini-card">
+              <h3 id="mini-prev-title">March 2026</h3>
+              <div class="mini-grid" id="mini-prev-grid"></div>
+            </div>
+            <div class="mini-card">
+              <h3 id="mini-next-title">May 2026</h3>
+              <div class="mini-grid" id="mini-next-grid"></div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">DNEX | Dipostar Nutrition Expert</footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
+

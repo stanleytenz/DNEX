@@ -1,0 +1,163 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DNEX | Make Your Goal</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="site-header">
+        <div class="brand">
+          <img src="DNEX logo.png" alt="DNEX logo" />
+          <div class="brand-name">DNEX</div>
+        </div>
+        <nav class="site-nav">
+          <a href="index.html">Home</a>
+          <a href="diva.html">Ask DIVA</a>
+          <a href="goal.html">Make Your Goal</a>
+          <a href="calendar.html">Calendar</a>
+          <a href="about.html">About DNEX</a>
+        </nav>
+        <div class="auth-actions">
+          <a class="ghost" href="login.html">Log in</a>
+          <a class="primary" href="register.html">Register</a>
+        </div>
+        <button class="nav-toggle" type="button">Menu</button>
+      </header>
+
+      <main class="main-content">
+        <section class="goal-wrapper">
+          <div class="goal-header">
+            <h1>Make Your Goal</h1>
+            <p>Share a few details so we can personalize your nutrition journey.</p>
+          </div>
+
+          <form class="form-card" id="goal-form">
+            <div class="form-section">
+              <div class="section-title">Personal Information</div>
+              <div class="form-grid">
+                <label class="form-field">
+                  Name
+                  <input type="text" name="name" placeholder="Full name" />
+                </label>
+                <label class="form-field">
+                  Age
+                  <input type="number" name="age" min="1" placeholder="Years" />
+                </label>
+                <label class="form-field">
+                  Gender
+                  <select name="gender">
+                    <option value="">Select</option>
+                    <option>Female</option>
+                    <option>Male</option>
+                    <option>Prefer not to say</option>
+                  </select>
+                </label>
+                <label class="form-field">
+                  Weight (kg)
+                  <input type="number" name="weight" min="1" step="0.1" placeholder="kg" />
+                </label>
+                <label class="form-field">
+                  Height (cm)
+                  <input type="number" name="height" min="1" step="0.1" placeholder="cm" />
+                </label>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <div class="section-title">Activity & Sleep</div>
+              <div class="form-grid">
+                <label class="form-field">
+                  Exercise type
+                  <input type="text" name="exercise_type" placeholder="Example: jogging, gym" />
+                </label>
+                <label class="form-field">
+                  Times per week
+                  <input type="number" name="exercise_frequency" min="0" placeholder="Times" />
+                </label>
+                <label class="form-field">
+                  Duration per session (minutes)
+                  <input type="number" name="exercise_duration" min="0" placeholder="Minutes" />
+                </label>
+                <label class="form-field">
+                  Average sleep per day (hours)
+                  <input type="number" name="sleep_hours" min="0" step="0.1" placeholder="Hours" />
+                </label>
+                <label class="form-field">
+                  Average steps per day (steps)
+                  <input type="number" name="steps" min="0" placeholder="Steps" />
+                </label>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <div class="section-title">Program Goal</div>
+              <div class="form-grid">
+                <label class="form-field">
+                  Goal for joining this program
+                  <select name="goal">
+                    <option value="">Select</option>
+                    <option>Fat loss</option>
+                    <option>Weight loss</option>
+                    <option>Muscle gain</option>
+                    <option>Appetite control</option>
+                  </select>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <div class="section-title">Additional Information (Tags)</div>
+              <p>Choose any conditions that may affect nutrition. A detail box will appear for each selection.</p>
+              <div class="tag-list" id="condition-tags">
+                <label class="tag"><input type="checkbox" value="heart_disease" data-label="Heart disease" />Heart disease</label>
+                <label class="tag"><input type="checkbox" value="stroke" data-label="Stroke" />Stroke</label>
+                <label class="tag"><input type="checkbox" value="diabetes" data-label="Diabetes" />Diabetes</label>
+                <label class="tag"><input type="checkbox" value="diet_related_cancer" data-label="Diet-related cancer" />Diet-related cancer</label>
+                <label class="tag"><input type="checkbox" value="celiac_disease" data-label="Celiac disease" />Celiac disease</label>
+                <label class="tag"><input type="checkbox" value="crohns" data-label="Crohn's disease" />Crohn's disease</label>
+                <label class="tag"><input type="checkbox" value="ulcerative_colitis" data-label="Ulcerative colitis" />Ulcerative colitis</label>
+                <label class="tag"><input type="checkbox" value="gerd" data-label="GERD" />GERD</label>
+                <label class="tag"><input type="checkbox" value="lactose_intolerance" data-label="Lactose intolerance" />Lactose intolerance</label>
+                <label class="tag"><input type="checkbox" value="fructose_malabsorption" data-label="Fructose malabsorption" />Fructose malabsorption</label>
+                <label class="tag"><input type="checkbox" value="short_bowel" data-label="Short bowel syndrome" />Short bowel syndrome</label>
+                <label class="tag"><input type="checkbox" value="pancreatic_insufficiency" data-label="Pancreatic insufficiency" />Pancreatic insufficiency</label>
+                <label class="tag"><input type="checkbox" value="chronic_pancreatitis" data-label="Chronic pancreatitis" />Chronic pancreatitis</label>
+                <label class="tag"><input type="checkbox" value="cystic_fibrosis" data-label="Cystic fibrosis" />Cystic fibrosis</label>
+                <label class="tag"><input type="checkbox" value="liver_disease" data-label="Liver disease" />Liver disease</label>
+                <label class="tag"><input type="checkbox" value="alcohol_use_disorder" data-label="Alcohol use disorder" />Alcohol use disorder</label>
+                <label class="tag"><input type="checkbox" value="radiation_therapy" data-label="Radiation therapy effects" />Radiation therapy effects</label>
+                <label class="tag"><input type="checkbox" value="chemotherapy" data-label="Chemotherapy effects" />Chemotherapy effects</label>
+                <label class="tag"><input type="checkbox" value="intestinal_lymphangiectasia" data-label="Intestinal lymphangiectasia" />Intestinal lymphangiectasia</label>
+                <label class="tag"><input type="checkbox" value="lymphoma" data-label="Lymphoma (intestinal)" />Lymphoma (intestinal)</label>
+                <label class="tag"><input type="checkbox" value="cows_milk_protein" data-label="Cow's milk protein intolerance" />Cow's milk protein intolerance</label>
+                <label class="tag"><input type="checkbox" value="soy_protein" data-label="Soy protein intolerance" />Soy protein intolerance</label>
+                <label class="tag"><input type="checkbox" value="hypertension" data-label="Hypertension" />Hypertension</label>
+                <label class="tag"><input type="checkbox" value="high_cholesterol" data-label="High cholesterol" />High cholesterol</label>
+                <label class="tag"><input type="checkbox" value="chronic_kidney_disease" data-label="Chronic kidney disease" />Chronic kidney disease</label>
+                <label class="tag"><input type="checkbox" value="thyroid_disorder" data-label="Thyroid disorder" />Thyroid disorder</label>
+                <label class="tag"><input type="checkbox" value="osteoporosis" data-label="Osteoporosis" />Osteoporosis</label>
+                <label class="tag"><input type="checkbox" value="food_allergy" data-label="Food allergy" />Food allergy</label>
+                <label class="tag"><input type="checkbox" value="other_condition" data-label="Others" />Others</label>
+              </div>
+              <div id="condition-details" class="details-grid"></div>
+            </div>
+
+            <div class="form-actions">
+              <button class="secondary" type="reset">Reset</button>
+              <button class="primary" type="button" id="continue-btn">Continue to DIVA</button>
+            </div>
+          </form>
+        </section>
+      </main>
+
+      <footer class="footer">DNEX | Dipostar Nutrition Expert</footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
+
